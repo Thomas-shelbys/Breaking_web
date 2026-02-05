@@ -1,0 +1,56 @@
+//information disclosure:
+
+
+1.https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files
+2.https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-error-messages
+3.https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-on-debug-page
+4.https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass
+
+//path or directory traversal vulnerability
+
+
+1.https://portswigger.net/web-security/file-path-traversal/lab-simple
+2.https://portswigger.net/web-security/file-path-traversal/lab-absolute-path-bypass
+3.https://portswigger.net/web-security/file-path-traversal/lab-sequences-stripped-non-recursively
+4.https://portswigger.net/web-security/file-path-traversal/lab-validate-start-of-path
+/******                   exercise                        *********/
+5.https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass
+
+
+
+//Broken access control 
+
+
+1.https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter
+2.https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids
+3.https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile
+4.https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure
+
+
+
+// xss-cross site scripting
+
+1.https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded
+2.https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded
+3.https://portswigger.net/web-security/cross-site-scripting/contexts/lab-attribute-angle-brackets-html-encoded
+4.href:https://portswigger.net/web-security/cross-site-scripting/contexts/lab-href-attribute-double-quotes-html-encoded
+5.https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-angle-brackets-html-encoded
+6.https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element
+/************************                    practice                   ****************************/
+7.https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink 
+
+
+//sql injection 
+
+
+1.https://portswigger.net/web-security/sql-injection/lab-login-bypass
+2.https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data
+3.https://portswigger.net/web-security/sql-injection/union-attacks/lab-retrieve-data-from-other-tables
+
+
+
+
+
+
+
+
